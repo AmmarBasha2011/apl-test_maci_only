@@ -1,0 +1,20 @@
+{
+  "name": "test_maci_only",
+  "package": "test-maci-only",
+  "version": "1.0.0",
+  "title": "مكتبة test_maci_only — مكتبة maci للغة APL للغة APL",
+  "description": "مكتبة maci للغة APL. كلمات عربية للغة APL تلف حزمة maci.",
+  "entry": "test_maci_only_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "test-maci-only"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "test_maci_only"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-test_maci_only"
+}
