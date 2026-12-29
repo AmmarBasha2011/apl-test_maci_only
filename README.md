@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة test_maci_only للغة APL
 
 مكتبة maci للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `maci`.
